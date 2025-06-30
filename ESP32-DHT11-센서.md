@@ -50,3 +50,74 @@
 
 <img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib.png" width="320" height="240"/>
 <img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib2.png" width="320" height="240"/>
+
+### 샘플코드 
+```c++
+#include "DHT.h" // DHT 센서 라이브러리 포함
+#include "Adafruit_Sensor.h" // Adafruit 통합 센서 라이브러리 포함
+
+// DHT11 센서가 연결된 ESP32 GPIO 핀 번호 정의
+#define DHTPIN 4 
+
+// DHT 센서의 타입 정의 (DHT11, DHT22, DHT21 중 선택)
+#define DHTTYPE DHT11 // DHT 11
+
+// DHT 객체 생성
+// DHT dht(핀 번호, 센서 타입)
+DHT dht(DHTPIN, DHTTYPE);
+
+void setup() {
+  Serial.begin(115200); // 시리얼 통신 시작 (보통 115200 bps 사용)
+  Serial.println(F("DHT11 테스트!")); // 시작 메시지 출력
+
+  dht.begin(); // DHT 센서 초기화
+}
+
+void loop() {
+  // 측정 간 간격 (DHT11은 약 250ms가 필요하며, 2초 정도 권장)
+  delay(2000); 
+
+  // 습도 읽기
+  float h = dht.readHumidity();
+  // 온도 읽기 (섭씨)
+  float t = dht.readTemperature();
+  // 온도 읽기 (화씨) - 필요하다면 사용
+  // float f = dht.readTemperature(true);
+
+  // 센서 읽기 실패 여부 확인
+  if (isnan(h) || isnan(t)) {
+    Serial.println(F("DHT 센서에서 데이터를 읽는 데 실패했습니다!"));
+    return;
+  }
+
+  // 시리얼 모니터에 값 출력
+  Serial.print(F("습도: "));
+  Serial.print(h);
+  Serial.print(F("%  온도: "));
+  Serial.print(t);
+  Serial.println(F("°C"));
+
+  // 필요하다면 화씨도 출력
+  // Serial.print(F("  온도: "));
+  // Serial.print(f);
+  // Serial.println(F("°F"));
+}
+```
+
+### 사용방법
+
+1. 위 코드를 Arduino IDE에 복사하여 붙여넣습니다.
+
+2. `DHTPIN` 정의를 실제 DHT11 센서의 데이터 핀이 연결된 ESP32 GPIO 핀 번호로 변경합니다.
+
+3. `도구(Tools)` 메뉴에서 올바른 **ESP32 보드** (예: ESP32 Dev Module)를 선택합니다.
+
+4. `도구(Tools)` 메뉴에서 ESP32가 연결된 **포트(Port)**를 선택합니다.
+
+5. 업로드(Upload) 버튼을 클릭하여 코드를 ESP32에 업로드합니다.
+
+6. 업로드가 완료되면 시리얼 모니터를 열고 (오른쪽 상단 돋보기 아이콘) 115200 보드 레이트로 설정합니다.
+
+7. 시리얼 모니터에 DHT11 센서에서 읽은 온도와 습도 값이 주기적으로 표시되는 것을 확인할 수 있습니다.
+
+이 코드를 통해 ESP32에서 DHT11 센서 데이터를 성공적으로 읽고 시리얼 모니터로 출력할 수 있습니다.
