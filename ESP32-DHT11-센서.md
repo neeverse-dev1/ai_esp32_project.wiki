@@ -2,7 +2,7 @@
 
 > ESP32에서 DHT11 센서를 사용하는 샘플 코드는 Arduino IDE 환경에서 가장 일반적으로 사용됩니다.
 
-**준비물:**
+### **준비물:**
 
 1. **ESP32 개발 보드:** (예: ESP32-DevKitC)
 
@@ -14,7 +14,7 @@
 
 5. **10kΩ 저항 (선택 사항):** DHT11 데이터 핀과 VCC 사이에 풀업 저항을 연결하면 안정성이 향상될 수 있습니다. (일부 DHT11 모듈에는 이미 내장되어 있습니다.)
 
-**회로 연결:**
+### **회로 연결:**
 
 * **DHT11 VCC (또는 +):** ESP32 3.3V 또는 5V 핀 (DHT11 모듈에 따라 다름. 데이터 시트 확인)
 
@@ -24,10 +24,9 @@
 
 * **10kΩ 저항 (선택 사항):** DHT11 Data 핀과 VCC 핀 사이에 연결 (풀업 저항)
 
-!https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_circuit.png!
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_circuit.png" width="640" height="480"/>
 
-
-**Arduino IDE 설정:**
+### **Arduino IDE 설정:**
 
 ESP32 Board Manager 설치:
 
