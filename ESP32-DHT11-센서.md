@@ -34,6 +34,7 @@
 
 * 추가적인 `보드 매니저 URLs(Additional Board Manager URLs)`에 다음 URL을 추가합니다:
 * https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+  또는 https://dl.espressif.com/dl/package_esp32_index.json
 
 * `도구(Tools)` > `보드(Board)` > `보드 매니저(Board Manager)`로 이동합니다.
 
