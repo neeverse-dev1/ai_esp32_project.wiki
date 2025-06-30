@@ -37,8 +37,8 @@ HC-SR04는 4개의 핀을 가지고 있습니다: VCC, GND, Trig (트리거), Ec
 // ESP32 HC-SR04 초음파 센서 샘플 코드
 
 // Trig 핀과 Echo 핀이 연결된 ESP32 GPIO 핀 번호 정의
-const int trigPin = 23; // Trig 핀을 ESP32 GPIO 23에 연결
-const int echoPin = 22; // Echo 핀을 ESP32 GPIO 22에 연결
+const int trigPin = 5; // Trig 핀을 ESP32 GPIO 5에 연결
+const int echoPin = 18; // Echo 핀을 ESP32 GPIO 18에 연결
 
 // 거리 측정을 위한 변수
 long duration; // 초음파가 돌아오는 데 걸린 시간
