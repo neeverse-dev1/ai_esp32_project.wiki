@@ -47,5 +47,5 @@
 
 * "Adafruit Unified Sensor" 라이브러리도 함께 설치해야 합니다. "Adafruit Unified Sensor"를 검색하여 설치합니다.
 
-<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib.png" width="640" height="480"/>
-<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib2.png" width="640" height="480"/>
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib.png" width="320" height="240"/>
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib2.png" width="320" height="240"/>
