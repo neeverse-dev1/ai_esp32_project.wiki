@@ -2,6 +2,9 @@
 
 ### DHT11 + HC_SR04 연결
 
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_hc_sr04_circuit.png" width="640" height="480"/>
+
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_sensors_bread.png" width="640" height="480"/>
 
 
 ### **샘플코드**
@@ -79,3 +82,6 @@ void loop() {
   delay(2000); // 2초마다 센서 값 읽기
 }
 ```
+
+### 실행 결과
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_hc_sr04_result.png" width="640" height="480"/>
