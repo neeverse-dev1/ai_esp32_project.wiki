@@ -28,21 +28,24 @@
 
 ### **Arduino IDE 설정:**
 
-ESP32 Board Manager 설치:
+1. **ESP32 Board Manager 설치:**
 
-Arduino IDE에서 파일(File) > 환경설정(Preferences)으로 이동합니다.
+* Arduino IDE에서 파일(File) > 환경설정(Preferences)으로 이동합니다.
 
-추가적인 보드 매니저 URLs(Additional Board Manager URLs)에 다음 URL을 추가합니다:
-https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+* 추가적인 보드 매니저 URLs(Additional Board Manager URLs)에 다음 URL을 추가합니다:
+* https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 
-도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)로 이동합니다.
+* 도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)로 이동합니다.
 
-"esp32"를 검색하여 설치합니다.
+* "esp32"를 검색하여 설치합니다.
 
-DHT 센서 라이브러리 설치:
+2. **DHT 센서 라이브러리 설치:**
 
-스케치(Sketch) > 라이브러리 포함(Include Library) > 라이브러리 관리(Manage Libraries...)로 이동합니다.
+* 스케치(Sketch) > 라이브러리 포함(Include Library) > 라이브러리 관리(Manage Libraries...)로 이동합니다.
 
-"DHT sensor"를 검색하여 Adafruit에서 제공하는 **"DHT sensor library"**를 설치합니다. (또는 DHT로 검색해서 DHT sensor library by Adafruit 설치)
+* "DHT sensor"를 검색하여 Adafruit에서 제공하는 **"DHT sensor library"**를 설치합니다. (또는 DHT로 검색해서 DHT sensor library by Adafruit 설치)
 
-"Adafruit Unified Sensor" 라이브러리도 함께 설치해야 합니다. "Adafruit Unified Sensor"를 검색하여 설치합니다.
+* "Adafruit Unified Sensor" 라이브러리도 함께 설치해야 합니다. "Adafruit Unified Sensor"를 검색하여 설치합니다.
+
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib.png" width="640" height="480"/>
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_lib2.png" width="640" height="480"/>
