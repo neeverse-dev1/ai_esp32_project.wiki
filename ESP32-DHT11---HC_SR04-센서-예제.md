@@ -84,4 +84,4 @@ void loop() {
 ```
 
 ### 실행 결과
-<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_hc_sr04_result.png" width="640" height="480"/>
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_dht11_hc_sr04_result.png" width="100%" height="100%"/>
