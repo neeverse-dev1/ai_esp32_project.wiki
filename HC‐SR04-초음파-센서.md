@@ -27,3 +27,6 @@ HC-SR04는 4개의 핀을 가지고 있습니다: VCC, GND, Trig (트리거), Ec
 * **Trig** -> ESP32의 GPIO 핀 (예: D5)
 
 * **Echo** -> ESP32의 GPIO 핀 (예: D18)
+
+<img src="https://github.com/neeverse-dev1/ai_esp32_project/blob/main/images/esp32_hc_sr04_circuit.png" width="640" height="480"/>
+
